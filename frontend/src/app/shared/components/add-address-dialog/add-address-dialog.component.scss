@@ -1,0 +1,19 @@
+.container {
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    .form-actions {
+      display: flex;
+      justify-content: space-around;
+    }
+  }
+}
+
+mat-dialog-actions {
+  display: flex;
+  justify-content: space-around;
+}
+
+

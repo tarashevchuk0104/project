@@ -1,0 +1,9 @@
+<h1>Address List</h1>
+<button mat-raised-button (click)="onAddAddress()">Add New</button>
+<table>
+  @for (address of addressList(); track $index) {
+    <tr>
+      <td>{{ address }}</td>
+    </tr>
+  }
+</table>
